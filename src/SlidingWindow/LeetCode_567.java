@@ -3,7 +3,7 @@ package SlidingWindow;
 public class LeetCode_567 {
 
 	public static void main(String[] args) {
-		boolean result = permutation("aab", "aaaa");
+		boolean result = permutation("aab", "baa");
 		
 		System.out.print(result);
 		
