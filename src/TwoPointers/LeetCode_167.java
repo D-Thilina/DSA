@@ -6,7 +6,7 @@ public class LeetCode_167 {
 
 	public static void main(String[] args) 
 	{
-		int[] arr = Sum(new int[]{2, 5, 6, 7, 10, 12, 21, 42}, 22);
+		int[] arr = Sum(new int[]{2,7,11,15}, 9);
 		System.out.println(Arrays.toString(arr));
 	}
 	
